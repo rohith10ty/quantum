@@ -1,32 +1,32 @@
 function Features() {
   const features = [
     {
-      title: "Fast Performance",
+      title: "⚡ Blazing Performance",
       description:
         "Optimized applications that deliver excellent speed and smooth user experience.",
     },
     {
-      title: "Responsive Design",
+      title: "🌐 Adaptive Experiences",
       description:
         "Fully responsive layouts that work perfectly on all devices and screen sizes.",
     },
     {
-      title: "Modern Technology",
+      title: "🚀 Modern Technology",
       description:
         "Built using the latest React and Tailwind CSS best practices.",
     },
     {
-      title: "Secure Solutions",
+      title: "🔒 Secure Solutions",
       description:
         "Reliable and secure applications with clean architecture and maintainable code.",
     },
     {
-      title: "Easy Customization",
+      title: "🔧 Flexible Solutions",
       description:
         "Flexible components that can be customized to fit different business needs.",
     },
     {
-      title: "24/7 Support",
+      title: "🤝 24/7 Support",
       description:
         "Dedicated support to ensure your application continues running smoothly.",
     },
@@ -37,7 +37,7 @@ function Features() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-14">
           <h2 className="text-4xl font-bold text-white">
-            Why Choose Us
+            Why Choose Quantum?
           </h2>
 
           <p className="mt-4 text-gray-400">
